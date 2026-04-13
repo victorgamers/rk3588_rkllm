@@ -1,0 +1,3 @@
+/mnt/ssd/llm/build/CMakeFiles/rkllm_llm.dir
+/mnt/ssd/llm/build/CMakeFiles/edit_cache.dir
+/mnt/ssd/llm/build/CMakeFiles/rebuild_cache.dir

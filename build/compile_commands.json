@@ -1,0 +1,17 @@
+[
+{
+  "directory": "/mnt/ssd/llm/build",
+  "command": "/usr/bin/c++ -I/mnt/ssd/llm/3dp/rkllm_api/include -I/mnt/ssd/llm/src -g -std=gnu++11 -o CMakeFiles/rkllm_llm.dir/src/main.cpp.o -c /mnt/ssd/llm/src/main.cpp",
+  "file": "/mnt/ssd/llm/src/main.cpp"
+},
+{
+  "directory": "/mnt/ssd/llm/build",
+  "command": "/usr/bin/c++ -I/mnt/ssd/llm/3dp/rkllm_api/include -I/mnt/ssd/llm/src -g -std=gnu++11 -o CMakeFiles/rkllm_llm.dir/src/RKLLMEngine.cpp.o -c /mnt/ssd/llm/src/RKLLMEngine.cpp",
+  "file": "/mnt/ssd/llm/src/RKLLMEngine.cpp"
+},
+{
+  "directory": "/mnt/ssd/llm/build",
+  "command": "/usr/bin/c++ -I/mnt/ssd/llm/3dp/rkllm_api/include -I/mnt/ssd/llm/src -g -std=gnu++11 -o CMakeFiles/rkllm_llm.dir/src/InferTaskManager.cpp.o -c /mnt/ssd/llm/src/InferTaskManager.cpp",
+  "file": "/mnt/ssd/llm/src/InferTaskManager.cpp"
+}
+]

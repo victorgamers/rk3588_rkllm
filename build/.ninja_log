@@ -1,0 +1,5 @@
+# ninja log v5
+1157	1397	1773658335611670052	rkllm_llm	dcfdb3c95e4bba08
+1	669	1773657132408990873	CMakeFiles/rkllm_llm.dir/src/main.cpp.o	6d811d039dc0a3f4
+1	1154	1773658335368339552	CMakeFiles/rkllm_llm.dir/src/RKLLMEngine.cpp.o	11f62ef3bdcc0011
+2	450	1773656205661824141	CMakeFiles/rkllm_llm.dir/src/InferTaskManager.cpp.o	2a9a57ca9fab2c36
